@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: cadetblue;
+            border: 2px solid red;
+             display: flex;
+             justify-content:space-evenly;
+             min-height: 600px;
+             align-items: center;
+             flex-direction: row-reverse;
+             flex-wrap: wrap;
+             column-gap: 40px;
+             row-gap: 40px;
+             
+        } 
+        .item{
+            background-color: yellowgreen;
+            border: 2px yellow solid;
+            height:50px;
+            width: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 1;
+        }
+        #item2{
+            flex-shrink: 0;
+            flex-grow: 1;
+            
+        }
+        @media(max-width:300px){
+            .container{
+                 flex-wrap: nowrap;
+                 background-color: black;
+            }
+            flex-wrap: nowrap;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class ="container">
+         <div class ="item">Item1</div> 
+         <div class ="item" id="item2">Item2</div> 
+         <div class ="item" >Item3</div> 
+         <div class ="item">Item4</div> 
+         <div class ="item">Item5</div> 
+         <div class ="item">Item6</div> 
+         <div class ="item">Item7</div> 
+         <div class ="item">Item8</div> 
+         
+    </div>
+</body>
+</html>
